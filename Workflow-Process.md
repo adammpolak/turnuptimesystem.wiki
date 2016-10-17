@@ -15,3 +15,5 @@ Once we have merged into dev, everyone will pull to ensure latest working code.
 WHAT IF I WANT SOMEONE ELSES WORKING BRANCH IN MY CURRENT BRANCH CAUSE I NEED THEIR CODE?
 
 First ask the team member to push their working branch to the main repo. Once they have done that and you are on your local working branch run: `git pull origin <team members feature branch that has been pushed to main>`
+
+Remember, this means if you are ready to submit a pull request on your feature branch, you are also submitting a pull request for that working branch you pulled in. This is important during pull request reviews because team members must be aware that some of the code is from another working branch, and should be disregarded during review.
