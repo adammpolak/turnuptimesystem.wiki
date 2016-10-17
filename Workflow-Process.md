@@ -12,3 +12,6 @@ Now everyone can pull your branch locally to work most up-to-date, and when you 
 
 Once we have merged into dev, everyone will pull to ensure latest working code.
 
+WHAT IF I WANT SOMEONE ELSES WORKING BRANCH IN MY CURRENT BRANCH CAUSE I NEED THEIR CODE?
+
+First ask the team member to push their working branch to the main repo. Once they have done that and you are on your local working branch run: `git pull origin <team members feature branch that has been pushed to main>`
